@@ -1,0 +1,15 @@
+Month: 2026-01
+Highest: A101 (17.66)
+Lowest: A107 (14.22)
+Society mean: 15.90
+
+Month: 2026-02
+Highest: A101 (18.55)
+Lowest: A107 (14.42)
+Society mean: 16.19
+
+Month: 2026-03
+Highest: A101 (18.58)
+Lowest: A109 (12.29)
+Society mean: 16.48
+
