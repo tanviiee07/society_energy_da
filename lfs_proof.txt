@@ -1,0 +1,11 @@
+﻿8fa7165ee4 * data/raw/society_meter_readings.csv
+.gitattributes
+.gitignore
+README.md
+data/raw/society_meter_readings.csv
+reports/eda_summary.txt
+reports/helper_note.md
+reports/peak_days.txt
+scripts/eda_summary.py
+scripts/generate_raw.py
+scripts/peak_days.py
