@@ -1,11 +1,13 @@
-﻿8fa7165ee4 * data/raw/society_meter_readings.csv
+﻿7aca3762aa * data/processed/meter_minute_readings.csv
 .gitattributes
 .gitignore
 README.md
-data/raw/society_meter_readings.csv
+data/processed/meter_minute_readings.csv
+lfs_proof.txt
 reports/eda_summary.txt
 reports/helper_note.md
 reports/peak_days.txt
 scripts/eda_summary.py
 scripts/generate_raw.py
+scripts/make_minute_data.py
 scripts/peak_days.py
