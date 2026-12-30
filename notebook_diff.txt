@@ -1,0 +1,11 @@
+﻿nbdiff old_review.ipynb notebooks/monthly_review.ipynb
+--- old_review.ipynb  2026-12-30 20:31:24.657452
++++ notebooks/monthly_review.ipynb  2026-12-30 20:31:15.855975
+## modified /cells/1/source:
+@@ -1,4 +1,4 @@
+-print("Flat-wise March usage (# = 2 kWh)")
++print("March usage by flat (# = 2 kWh)")
+ for r in rows:
+     if r["month"] == "2026-03":
+         kwh = float(r["avg_daily_kwh"])
+
